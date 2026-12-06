@@ -4,7 +4,7 @@ End-to-end private equity for the investor (Limited Partner), from fund due dili
 
 > **Independent community plugin.** Not affiliated with, endorsed by or sponsored by Anthropic, the IFRS Foundation, ILPA, IPEV or Microsoft. These names are used only to describe compatibility and the published standards and references the plugin works with.
 
-> **Disclaimer:** This plugin provides professional support for qualified finance teams. It is not accounting, audit, tax, legal or investment advice. All outputs, including figures, journal entries and IFRS disclosures, must be reviewed and approved by a qualified accountant before use. IFRS references should be confirmed against the current standards at https://www.ifrs.org.
+> **Disclaimer:** This plugin provides professional support for qualified finance teams. It is not accounting, audit, tax, legal or investment advice. All outputs, including figures, journal entries and IFRS disclosures, must be reviewed and approved by a qualified accountant before use. IFRS references should be confirmed against the current IFRS Accounting Standards as published by the IFRS Foundation.
 
 
 ## Contents
@@ -47,7 +47,7 @@ Connect in Claude settings (not bundled): document storage (SharePoint / OneDriv
 3. Onboard each fund with `/onboard-fund`.
 4. Ask Claude to run the benchmark in `references/calculations.md` with its Python tool and confirm it returns the expected value before first use.
 
-IFRS paragraph references should be confirmed against https://www.ifrs.org by your technical accounting team before external use.
+IFRS paragraph references should be confirmed against the current published standards by your technical accounting team before external use.
 
 ## Licence
 
