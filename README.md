@@ -1,15 +1,17 @@
 # PE Plugins marketplace
 
-A Claude plugin marketplace containing **pe-lp-accounting**: end-to-end investor-side private equity accounting, reporting and IFRS compliance.
+An independent community plugin marketplace, for use with Claude, containing **pe-lp-accounting**: end-to-end investor-side private equity accounting, reporting and IFRS compliance.
+
+> **Independent community plugin.** Not affiliated with, endorsed by or sponsored by Anthropic, the IFRS Foundation, ILPA, IPEV or Microsoft. These names are used only to describe compatibility and the published standards and references the plugin works with.
 
 > **Disclaimer:** This plugin provides professional support for qualified finance teams. It is not accounting, audit, tax, legal or investment advice. All outputs, including figures, journal entries and IFRS disclosures, must be reviewed and approved by a qualified accountant before use. IFRS references should be confirmed against the current standards at https://www.ifrs.org.
 
 
-![version](https://img.shields.io/badge/version-1.0.4-blue) ![checks](https://img.shields.io/badge/validation-33%2F33%20passed-brightgreen) ![IFRS](https://img.shields.io/badge/IFRS-reviewed%20Nov%202026-informational)
+![version](https://img.shields.io/badge/version-1.0.5-blue) ![checks](https://img.shields.io/badge/validation-33%2F33%20passed-brightgreen) ![references](https://img.shields.io/badge/references-checked%20Nov%202026-informational)
 
 ## Validation checks
 
-**Last validated:** 24 November 2026 · **Version:** 1.0.4 · **Result:** 33 of 33 automated checks passed · [Full report](plugins/pe-lp-accounting/VALIDATION.md)
+**Last validated:** 24 November 2026 · **Version:** 1.0.5 · **Result:** 33 of 33 automated checks passed · [Full report](plugins/pe-lp-accounting/VALIDATION.md)
 
 | Test suite | Checks | Result |
 |---|---|---|
@@ -20,7 +22,7 @@ A Claude plugin marketplace containing **pe-lp-accounting**: end-to-end investor
 
 | Area | What was tested | Result |
 |---|---|---|
-| IRR | Microsoft Excel XIRR documentation example (37.3363%), closed-form 2-year case, loss-making fund (-20%) | ✅ Exact match |
+| IRR | published spreadsheet XIRR reference example (37.3363%), closed-form 2-year case, loss-making fund (-20%) | ✅ Exact match |
 | DPI / RVPI / TVPI | Sample fund; fund with no distributions | ✅ Exact match |
 | PME (Kaplan-Schoar) | Fund 1.5x vs index 1.2x = 1.25 | ✅ Exact match |
 | NAV roll-forward | Cash flows after GP report date, FX 0.385, manual adjustment | ✅ Exact match |
@@ -79,7 +81,7 @@ A private repository works for your organisation as long as users have access to
 /plugin install pe-lp-accounting@pe-plugins
 ```
 
-## Install in the Claude app (organisation)
+## Install in the Claude app (organization)
 
 An organisation owner can add the GitHub repository as a plugin marketplace in the organisation's plugin settings and enable `pe-lp-accounting` for members. Alternatively, upload the plugin folder as a zip where your plan supports custom plugin uploads.
 
@@ -95,7 +97,7 @@ python3 -m unittest discover -s tools/tests -v
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). Copyright (c) 2026 patwalshailender-jpg.
+MIT. See [LICENSE](LICENSE).
 
 ## Privacy
 

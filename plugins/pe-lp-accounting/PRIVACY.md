@@ -1,7 +1,9 @@
 # Privacy policy: PE LP Accounting plugin
 
 **Effective date:** 24 November 2026
-**Publisher:** patwalshailender-jpg · Contact: patwal.shailender@gmail.com
+**Maintainer:** independent author (GitHub: patwalshailender-jpg)
+
+> **Independent community plugin.** Not affiliated with, endorsed by or sponsored by Anthropic, the IFRS Foundation, ILPA, IPEV or Microsoft. These names are used only to describe compatibility and the published standards and references the plugin works with.
 
 ## Summary
 
@@ -23,7 +25,7 @@ The PE LP Accounting plugin consists only of instructions and reference material
 
 ## Retention
 
-The plugin retains no data. Conversation data is handled under the user's agreement with Anthropic, and any filed documents under the user's own storage provider's terms.
+The plugin retains no data. Conversation data is handled under the user's own agreement with their AI service provider, and any filed documents under the user's own storage provider's terms.
 
 ## Users
 
@@ -35,4 +37,4 @@ Changes to this policy are recorded in the repository's CHANGELOG.
 
 ## Contact
 
-Questions about this policy: patwal.shailender@gmail.com
+Questions about this policy: open an issue on the GitHub repository (github.com/patwalshailender-jpg/Private-Equity/issues).

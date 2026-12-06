@@ -1,6 +1,8 @@
 # PE LP Accounting plugin
 
-End-to-end private equity for the investor (Limited Partner), from fund due diligence to fund close-out, following IFRS and industry standards (ILPA templates, IPEV Valuation Guidelines).
+End-to-end private equity for the investor (Limited Partner), from fund due diligence to fund close-out, working with IFRS Accounting Standards, ILPA reporting templates and the IPEV Valuation Guidelines.
+
+> **Independent community plugin.** Not affiliated with, endorsed by or sponsored by Anthropic, the IFRS Foundation, ILPA, IPEV or Microsoft. These names are used only to describe compatibility and the published standards and references the plugin works with.
 
 > **Disclaimer:** This plugin provides professional support for qualified finance teams. It is not accounting, audit, tax, legal or investment advice. All outputs, including figures, journal entries and IFRS disclosures, must be reviewed and approved by a qualified accountant before use. IFRS references should be confirmed against the current standards at https://www.ifrs.org.
 
@@ -49,7 +51,7 @@ IFRS paragraph references should be confirmed against https://www.ifrs.org by yo
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). Copyright (c) 2026 patwalshailender-jpg.
+MIT. See [LICENSE](LICENSE).
 
 ## Privacy
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.5 - 6 December 2026
+- Directory policy: removed wording that could read as a brand claim; added independence and non-affiliation notice; removed copyright and personal contact lines from READMEs and privacy policy (licence file unchanged).
+
 ## 1.0.4 - 24 November 2026
 - Privacy policy added (PRIVACY.md).
 

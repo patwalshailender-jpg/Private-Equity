@@ -12,7 +12,7 @@ All arithmetic in this plugin must be computed, never estimated. Run the functio
 | `management_fee(base, annual_rate, start, end, offsets, discount_rate)` | Pro-rata fee, Actual/365 | `=base*rate*days/365*(1-disc)-offsets` |
 | `european_waterfall(contributed, total_distributable, years, hurdle, carry, catch_up)` | Carry reasonableness check | Tiered waterfall |
 
-Validated: 33 of 33 checks passed, including Microsoft's published Excel XIRR example (37.3363%). Full test suite and the command-line version are in the repository's `tools/` folder.
+Validated: 33 of 33 checks passed, including the published spreadsheet XIRR reference example (37.3363%). Full test suite and the command-line version are in the repository's `tools/` folder.
 
 ## Benchmark to confirm before use
 

@@ -17,7 +17,7 @@
 
 | Area | Case | Expected | Actual | Result | Benchmark source |
 |---|---|---|---|---|---|
-| IRR | Microsoft Excel XIRR documentation example | 37.3363% | 37.3363% | PASS | Microsoft Support: XIRR function |
+| IRR | published spreadsheet XIRR reference example | 37.3363% | 37.3363% | PASS | Spreadsheet XIRR function documentation |
 | IRR | 1.5x over 730 days (closed form) | 22.4745% | 22.4745% | PASS | 1.5^(365/730) - 1 |
 | IRR | Loss-making fund | -20.0000% | -20.0000% | PASS | Hand calculation |
 | Multiples | DPI 3.5m / 7.0m | 0.5000x | 0.5000x | PASS | Hand calculation |
