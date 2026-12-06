@@ -45,13 +45,13 @@ Connect in Claude settings (not bundled): document storage (SharePoint / OneDriv
 1. Fill `references/templates.md` (section gl_mapping) with your chart of accounts.
 2. Review `references/policies.md` and record any overrides with `/policy-setup`.
 3. Onboard each fund with `/onboard-fund`.
-4. Run `python3 references/calculations.md selftest`.
+4. Ask Claude to run the benchmark in `references/calculations.md` with its Python tool and confirm it returns the expected value before first use.
 
 IFRS paragraph references should be confirmed against https://www.ifrs.org by your technical accounting team before external use.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE.txt](LICENSE.txt).
 
 ## Privacy
 

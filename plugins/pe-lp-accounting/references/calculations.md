@@ -16,7 +16,15 @@ Validated: 33 of 33 checks passed, including the published spreadsheet XIRR refe
 
 ## Benchmark to confirm before use
 
-`xirr([("2008-01-01", -10000), ("2008-03-01", 2750), ("2008-10-30", 4250), ("2009-02-15", 3250), ("2009-04-01", 2750)])` must return `0.373362535`.
+Call `xirr` with these five dated flows. The result must be `0.373362535`.
+
+```text
+2008-01-01  -10000
+2008-03-01    2750
+2008-10-30    4250
+2009-02-15    3250
+2009-04-01    2750
+```
 
 ## Code
 

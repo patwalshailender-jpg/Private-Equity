@@ -8,9 +8,9 @@
 
 | Test suite | File | Checks | Result |
 |---|---|---|---|
-| Independent benchmarks | `tools/tests/validate_benchmarks.py` | 19 | 19 passed |
-| Built-in self-test | `references/calculations.md selftest` | 9 | 9 passed |
-| Unit tests | `tools/tests/test_pe_calcs.py` | 5 | 5 passed |
+| Independent benchmarks | Benchmark test file in the repository's `tools/tests/` folder | 19 | 19 passed |
+| Built-in checks | Calculation functions in the Code section of `references/calculations.md` | 9 | 9 passed |
+| Unit tests | Unit test file in the repository's `tools/tests/` folder | 5 | 5 passed |
 | **Total** | | **33** | **33 passed** |
 
 ## 2. Benchmark results
@@ -39,7 +39,7 @@
 
 ## 3. Sample fund (end-to-end test)
 
-Source: `tools/tests/sample_cashflows.csv`, adjusted NAV 5,200,000 at 30 September 2026.
+Source: sample cash flow file in the repository's `tools/tests/` folder, adjusted NAV 5,200,000 at 30 September 2026.
 
 | Measure | Result |
 |---|---|
@@ -67,8 +67,4 @@ Source: `tools/tests/sample_cashflows.csv`, adjusted NAV 5,200,000 at 30 Septemb
 
 ## 6. How to re-run
 
-```bash
-python3 tools/tests/validate_benchmarks.py
-python3 plugins/pe-lp-accounting/references/calculations.md selftest
-python3 -m unittest discover -s tools/tests -v
-```
+The test suite, the command-line calculator and the sample data live in the repository's `tools/` folder, outside the plugin folder. To re-run the checks, open the repository, go to `tools/tests/`, and execute the benchmark and unit test files with a standard Python 3 test runner. The calculation functions are in the Code section of `references/calculations.md`; ask Claude to run its benchmark with its Python tool.
