@@ -5,7 +5,7 @@ description: "Independently recalculate private equity management fees, fee offs
 
 # Fee, carry and expense validation
 
-Use `management_fee()` and `european_waterfall()` in `${CLAUDE_PLUGIN_ROOT}/references/calculations.md` for every calculation.
+Use `management_fee()` and `european_waterfall()` in `references/calculations.md` for every calculation.
 
 ## Management fee (`/fee-check`)
 1. Fee base per fund master for the period: commitment (investment period) or invested capital / NAV (post-period step-down).

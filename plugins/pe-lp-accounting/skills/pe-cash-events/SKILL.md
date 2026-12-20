@@ -5,12 +5,12 @@ description: "Process private equity capital call notices, distribution notices 
 
 # Capital calls, distributions and CV elections
 
-Inputs: the notice (filed via `pe-documents`), the fund master, the cash-flow ledger (`${CLAUDE_PLUGIN_ROOT}/references/templates.md` (section cash_flow_ledger)).
+Inputs: the notice (filed via `pe-documents`), the fund master, the cash-flow ledger (`references/templates.md` (section cash_flow_ledger)).
 
 ## Seven-step workflow (no payment release before step 5)
 1. Capture - confirm the notice is in the register.
 2. Extract - notice no., notice date, due / value date, total fund amount, our amount, currency, bank details, component split.
-3. Validate (controls in `${CLAUDE_PLUGIN_ROOT}/references/controls.md`):
+3. Validate (controls in `references/controls.md`):
    - C3 our call <= unfunded + recallable (compute with `references/calculations.md`, function `unfunded`).
    - C4 pro-rata: our amount = commitment / total fund commitments x fund-level amount (tolerance 0.01%).
    - C1 bank details equal the locked master; if not -> HOLD and require call-back evidence.

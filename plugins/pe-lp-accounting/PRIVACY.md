@@ -37,4 +37,4 @@ Changes to this policy are recorded in the repository's CHANGELOG.
 
 ## Contact
 
-Questions about this policy: open an issue on the GitHub repository (github.com/patwalshailender-jpg/Private-Equity/issues).
+Questions about this policy: open an issue on the GitHub repository (the Issues tab of the GitHub repository).

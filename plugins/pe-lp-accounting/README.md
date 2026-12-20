@@ -38,7 +38,7 @@ End-to-end private equity for the investor (Limited Partner), from fund due dili
 
 ## Recommended connectors
 
-Connect in Claude settings (not bundled): document storage (SharePoint / OneDrive or Google Drive) for the document vault, email (Outlook or Gmail) for notice intake, and your ERP if a connector exists. Without connectors the plugin works on uploaded files and produces outputs for manual filing and upload.
+Connect in Claude (not bundled): document storage (SharePoint / OneDrive or Google Drive) for the document vault, email (Outlook or Gmail) for notice intake, and your ERP if a connector exists. Without connectors the plugin works on uploaded files and produces outputs for manual filing and upload.
 
 ## Before first use
 

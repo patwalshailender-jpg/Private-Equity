@@ -5,7 +5,7 @@ description: "Produce private equity NAV and performance reporting - commitment,
 
 # NAV and performance reporting
 
-All figures come from the cash-flow ledger and NAV history; all calculations run through `${CLAUDE_PLUGIN_ROOT}/references/calculations.md` (xirr, multiples, ks_pme, unfunded). Field definitions follow the ILPA Reporting Template.
+All figures come from the cash-flow ledger and NAV history; all calculations run through `references/calculations.md` (xirr, multiples, ks_pme, unfunded). Field definitions follow the ILPA Reporting Template.
 
 ## Fund schedule (`/nav-pack`)
 One row per fund, subtotals by strategy, vintage, currency, GP:

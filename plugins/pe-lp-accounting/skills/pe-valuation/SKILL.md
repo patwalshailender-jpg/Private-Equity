@@ -5,11 +5,11 @@ description: "Determine fair value of private equity fund interests under IFRS 1
 
 # Valuation and NAV roll-forward
 
-Policy: P7 in `${CLAUDE_PLUGIN_ROOT}/references/policies.md`. NAV is a starting point; IFRS has no NAV practical expedient, so the memo must explain why the adjusted NAV represents fair value.
+Policy: P7 in `references/policies.md`. NAV is a starting point; IFRS has no NAV practical expedient, so the memo must explain why the adjusted NAV represents fair value.
 
 ## Roll-forward (`/nav-rollforward`)
 Adjusted NAV = (GP NAV at last report date + calls after - distributions after) x closing FX + market / known-event adjustments.
-Compute with `nav_rollforward()` in `${CLAUDE_PLUGIN_ROOT}/references/calculations.md`.
+Compute with `nav_rollforward()` in `references/calculations.md`.
 
 Steps per fund:
 1. Record GP report date; flag if older than one quarter (P16, C6).

@@ -12,7 +12,7 @@ Produce a checklist with findings and evidence for: GP track record (net IRR, TV
 Sections: recommendation; fund summary; terms table; track record; fit with allocation and pacing (call `pe-liquidity-tax` pacing output); key risks and mitigants; fees and total cost estimate; approval requested. Record the approval reference once granted - the fund master cannot be activated without it (control C9).
 
 ## 3. LPA abstraction (`/onboard-fund`)
-Read LPA, side letter and subscription documents. Fill every column of `${CLAUDE_PLUGIN_ROOT}/references/templates.md` (section fund_master):
+Read LPA, side letter and subscription documents. Fill every column of `references/templates.md` (section fund_master):
 - Identity: fund code, name, GP, administrator, auditor, domicile, vintage, strategy, geography, currency.
 - Commitment: amount, total fund size, our close, equalisation terms.
 - Term: investment period end, term, extensions, key-person clause.
@@ -24,4 +24,4 @@ Read LPA, side letter and subscription documents. Fill every column of `${CLAUDE
 Quote the clause reference for every abstracted term. Flag ambiguous clauses for legal / Financial Controller confirmation. Save the abstraction memo to `07_Memos`.
 
 ## 4. Policy setup (`/policy-setup`)
-Start from `${CLAUDE_PLUGIN_ROOT}/references/policies.md` (P1-P16). Record any override with reason, approver and effective date (control C11). Lock the policy table per financial year.
+Start from `references/policies.md` (P1-P16). Record any override with reason, approver and effective date (control C11). Lock the policy table per financial year.

@@ -22,4 +22,4 @@ Every output that depends on a policy must state the policy applied.
 | P15 | Performance | Net IRR (XIRR, adjusted NAV as terminal value), DPI, RVPI, TVPI, KS-PME; gross MOIC as reported by GP. | ILPA / market practice |
 | P16 | Thresholds | Fee variance 1% or fixed amount; NAV staleness 1 quarter; break escalation 60 days. | Configurable |
 
-Paragraph references should be confirmed against the current standards on https://www.ifrs.org before external use.
+Paragraph references should be confirmed against the current standards on the IFRS Foundation website before external use.

@@ -7,7 +7,6 @@ An independent community plugin marketplace, for use with Claude, containing **p
 > **Disclaimer:** This plugin provides professional support for qualified finance teams. It is not accounting, audit, tax, legal or investment advice. All outputs, including figures, journal entries and IFRS disclosures, must be reviewed and approved by a qualified accountant before use. IFRS references should be confirmed against the current standards at https://www.ifrs.org.
 
 
-![version](https://img.shields.io/badge/version-1.0.5-blue) ![checks](https://img.shields.io/badge/validation-33%2F33%20passed-brightgreen) ![references](https://img.shields.io/badge/references-checked%20Nov%202026-informational)
 
 ## Validation checks
 
@@ -39,13 +38,7 @@ An independent community plugin marketplace, for use with Claude, containing **p
 
 **Limitations:** the European waterfall is a single-contribution-date reasonableness check; accounting policy defaults require approval by your technical accounting function; extraction from real LPAs and GP notices should be validated on live documents. Outputs are professional support only, not accounting, audit, tax or investment advice.
 
-**Re-run the checks:**
-
-```bash
-python3 tools/tests/validate_benchmarks.py
-python3 tools/scripts/pe_calcs.py selftest
-python3 -m unittest discover -s tools/tests -v
-```
+**Re-run the checks:** the validation benchmarks, the calculation self-test and the unit tests are in the `tools/` folder.
 
 ## Repository layout
 
@@ -61,39 +54,17 @@ plugins/pe-lp-accounting/
   tests/                               Unit tests
 ```
 
-## Publish on GitHub
+## Use
 
-```bash
-git init
-git add .
-git commit -m "PE LP accounting plugin v1.0.0"
-git branch -M main
-git remote add origin https://github.com/<your-org>/<repo-name>.git
-git push -u origin main
-```
-
-A private repository works for your organisation as long as users have access to it.
-
-## Install in Claude Code
-
-```
-/plugin marketplace add <your-org>/<repo-name>
-/plugin install pe-lp-accounting@pe-plugins
-```
-
-## Install in the Claude app (organization)
-
-An organisation owner can add the GitHub repository as a plugin marketplace in the organisation's plugin settings and enable `pe-lp-accounting` for members. Alternatively, upload the plugin folder as a zip where your plan supports custom plugin uploads.
+Add this repository as a plugin marketplace in Claude, then enable the `pe-lp-accounting` plugin. In the Claude app, an organisation owner can do this in the organisation's plugin area for all members. A private repository works for your organisation as long as users have access to it.
 
 ## Update
 
-Bump `version` in both `marketplace.json` and `plugin.json`, push, then run `/plugin marketplace update pe-plugins`.
+Raise `version` in both `marketplace.json` and the plugin manifest, then publish the change to the repository.
 
 ## Test
 
-```bash
-python3 -m unittest discover -s tools/tests -v
-```
+The unit tests are in the `tools/tests` folder.
 
 ## Licence
 

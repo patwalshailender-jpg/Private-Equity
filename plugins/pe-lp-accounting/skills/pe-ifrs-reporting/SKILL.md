@@ -5,7 +5,7 @@ description: "Prepare IFRS financial statement content for private equity fund i
 
 # IFRS reporting and disclosures
 
-Policies: `${CLAUDE_PLUGIN_ROOT}/references/policies.md`. Cite the policy number and standard in every note working paper. Confirm paragraph references against https://www.ifrs.org before external use.
+Policies: `references/policies.md`. Cite the policy number and standard in every note working paper. Confirm paragraph references against the IFRS Foundation website before external use.
 
 ## Outputs (`/pe-disclosures`)
 | Note | Content |
